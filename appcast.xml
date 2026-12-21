@@ -6,6 +6,15 @@
         <description>Updates of Mirror for macOS</description>
         <language>en</language>
         <item>
+            <title>Mirror 0.7.1</title>
+            <link>https://github.com/ozloti/mirror-releases/releases/tag/v0.7.1</link>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <pubDate>Mon, 21 Dec 2026 21:48:37 +0000</pubDate>
+            <enclosure url="https://github.com/ozloti/mirror-releases/releases/download/v0.7.1/Mirror-0.7.1.zip" length="7074441" type="application/octet-stream" sparkle:edSignature="JI8lzxWQZX47sV6EYeOdKYCUAcKGBbZS/iFtJnLtjIrwcETdX8Dl6iI+6VBGhjKX2isxwGvHetEb/GsCtbcBCA=="/>
+        </item>
+        <item>
             <title>Mirror 0.7.0</title>
             <link>https://github.com/ozloti/mirror-releases/releases/tag/v0.7.0</link>
             <sparkle:version>31</sparkle:version>
